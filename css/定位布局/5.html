@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 200vh;/*100vh=100%*/
+            /* width: 200vw; */
+        }
+        .box{
+            width: 500px;
+            height: 500px;
+            background-color: red;
+            /* position: sticky; */
+            /* left: 0; */
+            z-index: 1;/*有定位属性设置层级才生效*/
+            position: absolute;
+        }
+        .box2{
+            height: 100px;
+            background-color: blue;
+            position: sticky;/*粘性定位*/
+            top: 0;
+        }
+        .wrap{
+            width: 50px;
+            height: 50px;
+            background-color: blueviolet;
+            position: sticky;
+            top: 0;
+            z-index: 999;/*设置层级,不能盖住父容器外的容器*/
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="wrap"></div>
+    </div>
+    <div class="box2"></div>
+</body>
+</html>

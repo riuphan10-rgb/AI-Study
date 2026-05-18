@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 300px;
+            height: 300px;
+            border: 2px solid #000;
+            position: relative;
+        }
+        .wrap{
+            /* width: 50px;
+            height: 50px; */
+            background-color: #ee13c2;
+            position: absolute;/*脱离文档流*/
+            /* left: 300px; */
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%,-50%);/*平移:自身宽度的50%*/
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="wrap">hello</div>
+        <div class="name">11</div>
+    </div>
+</body>
+</html>
