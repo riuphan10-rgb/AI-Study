@@ -7,7 +7,7 @@
 - 创建对象的方式有哪些
 1. 字面量
 2. 构造函数（new Object（））
-3. new 一个构造函数          Person()
+3. new 一个构造函数（自己创建）          Person()
                            const obj = new Person()
 - 函数有二义性：可以普通调用，也可以new调用
 
